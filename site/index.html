@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="For Gold &amp; Glory — The Adventurer's Compendium. A fully indexed, searchable edition of Justen P. Brown's OSR rules tome (v2.0.1).">
+<title>For Gold &amp; Glory — The Adventurer's Compendium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Cinzel:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%231d3a6e'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f2e8cf' font-family='Georgia'%3EG%3C/text%3E%3C/svg%3E">
+<script>
+  // Set theme before first paint to avoid a flash of the wrong mode.
+  (function () {
+    try {
+      var t = localStorage.getItem('fgg-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#reader">Skip to text</a>
+
+<header class="masthead">
+  <button id="btn-menu" class="icon-btn desktop-hide" aria-label="Open contents" aria-expanded="false" aria-controls="sidebar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+
+  <div class="brand">
+    <span class="brand-emblem" aria-hidden="true">⚔</span>
+    <div class="brand-text">
+      <h1>For Gold &amp; Glory</h1>
+      <p>The Adventurer's Compendium · v2.0.1 · Justen P. Brown</p>
+    </div>
+  </div>
+
+  <div class="searchbox" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="m16.5 16.5 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Search sections… (press /)" aria-label="Search the book index"
+           aria-controls="search-results">
+    <kbd class="slash-hint" aria-hidden="true">/</kbd>
+    <button id="search-clear" class="icon-btn clear-btn" hidden aria-label="Clear search">✕</button>
+    <div id="search-results" class="search-results" hidden role="listbox" aria-label="Search results"></div>
+  </div>
+
+  <div class="page-jumper">
+    <label for="page-input" class="visually-hidden">Go to page</label>
+    <input id="page-input" type="number" min="1" max="384" inputmode="numeric" placeholder="Pg" aria-label="Go to book page">
+    <button id="page-go" class="btn-small" title="Jump to page">Go</button>
+  </div>
+
+  <button id="btn-theme" class="icon-btn" aria-label="Toggle dark mode" title="Toggle light / dark mode">
+    <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M4.9 4.9l1.9 1.9M17.2 17.2l1.9 1.9M19.1 4.9l-1.9 1.9M6.8 17.2l-1.9 1.9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  </button>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" class="sidebar" aria-label="Table of contents">
+    <nav id="toc" class="toc"></nav>
+    <footer class="side-foot">
+      <p>384 pages · 394 indexed sections</p>
+      <p class="fineprint">Fan reference edition. All text © its authors.</p>
+    </footer>
+  </aside>
+  <div id="scrim" class="scrim" hidden></div>
+
+  <main class="reader-wrap">
+    <article id="reader" class="reader" tabindex="-1">
+      <div id="pages"></div>
+    </article>
+
+    <div class="pager">
+      <button id="prev-page" class="btn-pager" disabled>‹ Previous page</button>
+      <span id="page-indicator" class="page-indicator" aria-live="polite">—</span>
+      <button id="next-page" class="btn-pager" disabled>Next page ›</button>
+    </div>
+  </main>
+</div>
+
+<noscript><p style="padding:2rem;text-align:center">This reader requires JavaScript to load the book data.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
