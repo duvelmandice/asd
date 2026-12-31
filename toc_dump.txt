@@ -1,0 +1,395 @@
+Table of Contents -> 0
+  Foreword -> 10
+  Editor's Foreword -> 11
+Introduction -> 12
+  Introduction to the Game -> 12
+    What is a Role-Playing Game? -> 12
+    The Golden Rule -> 12
+    A Word of Metagaming -> 12
+    Required Materials -> 12
+    Core Mechanic -> 12
+    A Note About Pronouns -> 12
+  An Example of Play -> 12
+  Glossary -> 13
+  Character Generation Basics -> 14
+Ability Scores -> 16
+  Strength -> 16
+  Dexterity -> 17
+  Constitution -> 17
+  Intelligence -> 18
+  Wisdom -> 18
+  Charisma -> 19
+Player Character Races -> 20
+  Ability Score Requirements -> 20
+  Ability Score Adjustments -> 20
+  Class Restrictions and Class Level Limits -> 20
+  Languages -> 20
+  Dwarves -> 20
+  Elves -> 21
+  Gnomes -> 22
+  Half-Elves -> 22
+  Halflings -> 23
+  Humans -> 24
+  Height, Weight, and Age -> 24
+Player Character Classes -> 26
+  Ability Score Requirements -> 26
+  Class Descriptions -> 26
+  Warrior -> 26
+    Fighter -> 26
+    Paladin -> 27
+    Ranger -> 28
+  Wizard -> 29
+    Mage -> 29
+    Specialist Mage -> 30
+  Priest -> 30
+    Cleric -> 31
+    Druid -> 32
+  Rogue -> 33
+    Thief -> 33
+    Bard -> 36
+  Multi-Class Characters -> 37
+  Dual-Class Characters -> 37
+    Energy Drain on Dual- and Multi-Class Characters -> 37
+Alignment -> 38
+  Law vs. Chaos -> 38
+  Good vs. Evil -> 38
+  The Nine Alignments -> 38
+  Tracking and Changing Alignment -> 39
+Combat Skills -> 40
+  Combat Skill Points -> 40
+  Ambidexterity -> 40
+  Weaponry Skills -> 40
+  Combat Methods -> 41
+    Melee Weaponry Methods -> 41
+    Ranged Weaponry Methods -> 41
+    Unarmed Combat Methods -> 42
+Non-Combat Skills -> 44
+  Learning Skills -> 44
+    Optional: Additional Skills -> 44
+    Beginning Trade or Knowledge -> 44
+    What Does a Character Know? -> 44
+  Using Skills -> 44
+    Ability Score Checks -> 44
+    Aiding Another -> 45
+    Difficulty Modifiers -> 45
+  Skill Descriptions -> 45
+Equipment -> 52
+  Starting Money -> 52
+  Standard Equipment Lists -> 52
+    Animals -> 55
+  Mundane Weapons -> 56
+  Mundane Armor -> 59
+    Donning Armor -> 60
+  Encumbrance -> 60
+  Example: Creating a Character -> 62
+Combat -> 64
+  Encounters -> 64
+    Encounter Actions -> 64
+  Combat -> 64
+    Time in Combat -> 64
+    Combat Sequence -> 64
+    Combat Initiative -> 64
+    The Attack Roll -> 64
+    Attack Modifiers -> 64
+    Multiple Attacks -> 65
+    Facing and Space -> 65
+    Weapon Length -> 65
+    Called Shot -> 65
+    Spell Casting -> 65
+    Two-Weapon Fighting -> 65
+    Attacks with the Non-Dominant Hand -> 66
+    Movement in Combat -> 66
+    Movement and Melee Attacks -> 66
+    Movement and Ranged Attacks -> 66
+    Charge -> 66
+    Retreat -> 66
+    Non-Lethal Combat -> 66
+    Brawling and Wrestling -> 66
+    Overbearing -> 66
+    Weapons and Non-Lethal Combat -> 67
+    Touch Spells and Combat -> 67
+    Ranged Attacks -> 67
+    Cover and Concealment -> 67
+    Firing into Crowds -> 67
+    Indirect Missiles -> 68
+    Typical Indirect Missiles -> 68
+    Heavy Objects as Missile Weapons -> 68
+  Saving Throws -> 68
+    Saving Throw Priorities -> 68
+    Creatures and Saving Throws -> 69
+    Voluntarily Failing Saving Throws -> 69
+    Ability Checks as Saving Throws -> 69
+    Modifying Saving Throws -> 69
+  Magic Resistance -> 69
+  Immunity to Weapons -> 70
+  Special Attacks -> 70
+    Turn Undead -> 70
+    Dominate Undead -> 70
+    Charmed Creatures -> 71
+    Gaze Attacks -> 71
+    Innate Abilities -> 71
+    Breath Weapons -> 71
+  Damaging Objects -> 71
+    Item Saving Throws -> 71
+  Morale -> 72
+  Example of Combat -> 73
+  Advanced Combat Rules -> 74
+    Siege Damage -> 74
+    Mounted Combat -> 74
+  Underwater Combat -> 74
+  Injury and Death -> 75
+  Special Conditions -> 75
+    Poison -> 76
+    Death -> 76
+    Death from Poison -> 76
+    Death Through Massive Damage -> 76
+    Raising the Dead -> 76
+  Healing -> 77
+    Natural Healing -> 77
+    Magical Healing -> 77
+  Diseases -> 77
+    Lycanthropy -> 79
+Adventuring and Exploration -> 80
+  Time -> 80
+  Movement -> 80
+    Overland Movement -> 80
+    Mounted Travel -> 80
+    Terrain and Vehicles -> 80
+    Terrain and Overland Movement -> 80
+    Roads and Trails -> 80
+    Obstacles and Hindrances -> 81
+  Water Travel -> 81
+    River -> 81
+    Ocean Voyage -> 81
+    Weather Conditions -> 82
+  Aerial Movement -> 82
+    Aerial Combat -> 82
+  Becoming Lost -> 84
+    Lost -> 84
+    Hopelessly Lost -> 84
+  Swimming -> 84
+    Holding a Character's Breath -> 85
+    Vision Underwater -> 85
+  Climbing -> 85
+    Climb Speed -> 85
+    Climbing Tools -> 85
+    Rappel -> 86
+  Vision and Light -> 86
+    Light -> 86
+    Infravision -> 86
+    Darkness -> 86
+    Using a Mirror -> 86
+  Hearing -> 87
+  Doors -> 87
+    Secret and Concealed Doors -> 87
+  Invisibility -> 87
+  Planes of Existence -> 87
+  Dimensional Space -> 87
+Encounters -> 90
+  Planned Encounters -> 90
+    Combining Keys and Triggers -> 90
+  Random Encounters -> 90
+    2–20 Table -> 90
+    Percentile Table -> 90
+  Dungeon Encounters -> 91
+    Dungeon Traps and Tricks -> 91
+  Wilderness Encounters -> 92
+  Special Encounter Tables -> 92
+  Encounter Checks -> 92
+    Encounter Size -> 92
+  Surprise -> 92
+    The Surprise Round -> 92
+  Encounter Distance -> 93
+    Encounter Reactions -> 93
+Experience -> 94
+  Story Related Experience -> 94
+Treasure, Magical Items, and Research -> 96
+  Magical Items -> 96
+    Using Magical Items -> 96
+    Researching and Crafting Magical Items -> 97
+    Recharging Magical Items -> 99
+    Destroying Magical Items -> 99
+Hirelings and Henchmen -> 100
+  Hirelings -> 100
+    0-Level Characters -> 100
+  Expert Hirelings -> 100
+    Assassins -> 100
+    Spies -> 100
+    Sages -> 101
+    Soldiers -> 101
+  Hiring Hirelings -> 102
+    Weekly Wages -> 102
+  Henchmen -> 102
+  Hiring Spell Casters -> 103
+  Morale -> 103
+Magic Overview and Spells -> 104
+  Wizard Spells -> 104
+    Schools of Magic -> 104
+    Illusions -> 104
+  Priest Spells -> 105
+  Researching Spells -> 105
+  Casting Spells -> 105
+  Wizard Spells by Level -> 105
+  Priest Spells by Level -> 108
+  Spell Descriptions -> 109
+  Alphabetical Spell List -> 110
+    A -> 110
+    B -> 115
+    C -> 118
+    D -> 128
+    E -> 135
+    F -> 140
+    G -> 149
+    H -> 152
+    I -> 156
+    J -> 160
+    K -> 160
+    L -> 161
+    M -> 164
+    N -> 173
+    O -> 174
+    P -> 174
+    Q -> 183
+    R -> 183
+    S -> 189
+    T -> 203
+    U -> 208
+    V -> 209
+    W -> 210
+Treasure Lists and Descriptions -> 218
+  Coins -> 218
+  Gemstones -> 218
+  Objects of Art -> 219
+  Other Treasure -> 219
+  Magical Items -> 220
+    Magical Item Tables -> 220
+  Potions & Oils -> 220
+    Potion Descriptions -> 222
+  Scrolls -> 227
+    Map Scrolls -> 227
+    Spell Scrolls -> 229
+    Protection Scrolls -> 230
+    Cursed Scrolls -> 232
+  Magical Rings -> 232
+    Magical Ring Descriptions -> 232
+  Magical Rods -> 238
+    Magical Rod Descriptions -> 239
+  Magical Staves -> 242
+    Magical Staff Descriptions -> 242
+  Magical Wands -> 245
+    Magical Wand Descriptions -> 246
+  Miscellaneous Magical Items -> 252
+    Magical Books & Tomes -> 252
+    Jewels & Jewelry -> 255
+    Cloaks & Robes -> 260
+    Boots & Gloves -> 263
+    Girdles & Helms -> 266
+    Bags & Bottles -> 268
+    Candles, Dusts & Stones -> 273
+    Household Items & Tools -> 278
+    Musical Instruments -> 281
+    Odd Curios -> 284
+  Magical Armor & Shields -> 294
+    Special Armor Descriptions -> 294
+  Magical Weapons -> 296
+    Special Weapon Descriptions -> 297
+    Intelligent Magical Weapons -> 303
+  Artifacts & Relics -> 305
+Bestiary -> 308
+  Creature Descriptions -> 308
+  Alphabetical Bestiary -> 309
+    Aerial Servant -> 309
+    Animal -> 310
+    Animal, Monstrous -> 312
+    Basilisk -> 313
+    Behir -> 314
+    Brownie -> 314
+    Bugbear -> 315
+    Centaur -> 315
+    Chimera -> 316
+    Cockatrice -> 316
+    Corpse Ravager -> 317
+    Couatl -> 317
+    Demon -> 317
+    Devil -> 318
+    Dragon -> 319
+    Dryad -> 326
+    Dwarf -> 326
+    Elemental -> 327
+    Elf -> 328
+    Ettin -> 329
+    Gazer -> 329
+    Genie -> 330
+    Ghoul -> 331
+    Giant -> 331
+    Gnoll -> 334
+    Gnome -> 334
+    Goblin -> 335
+    Golem -> 335
+    Griffon -> 337
+    Halfling -> 337
+    Harpy -> 338
+    Hobgoblin -> 338
+    Human -> 339
+    Hydra -> 339
+    Invisible Stalker -> 340
+    Kobold -> 340
+    Leprechaun -> 341
+    Lich -> 341
+    Lizard -> 342
+    Lizardman -> 342
+    Lycanthrope -> 343
+    Manticore -> 344
+    Medusa -> 345
+    Minotaur -> 345
+    Mongrelman -> 346
+    Mudman -> 346
+    Mummy -> 347
+    Night Hag -> 347
+    Nixie -> 348
+    Nymph -> 348
+    Ogre -> 349
+    Ooze -> 350
+    Orc -> 351
+    Otyugh -> 352
+    Owlbear -> 353
+    Phase Spider -> 353
+    Pixie -> 354
+    Rakshasa -> 354
+    Remorhaz -> 355
+    Salamander -> 355
+    Satyr -> 356
+    Shadow -> 357
+    Skeleton -> 357
+    Specter -> 358
+    Sprite -> 358
+    Tarrasque -> 359
+    Titan -> 359
+    Treant -> 360
+    Triton -> 360
+    Troll -> 361
+    Tunnel Lurk -> 362
+    Unicorn -> 362
+    Vampire -> 363
+    Water Serpent -> 363
+    Wight -> 364
+    Will O' Wisp -> 364
+    Winter Wolf -> 365
+    Wolfwere -> 365
+    Worg -> 366
+    Wraith -> 366
+    Wyvern -> 367
+    Xorn -> 367
+    Yeti -> 368
+    Zombie -> 368
+Index -> 368
+Legal -> 376
+  Redistributing For Gold & Glory™ -> 376
+  Publishing Your Own Works for For Gold & Glory™ -> 376
+  For Gold & Glory™ Compatibility-Statement License (CSL) -> 376
+  Open Game Content -> 376
+  OPEN GAME LICENSE Version 1.0a -> 376
+  Creative Commons Attribution-ShareAlike 4.0 Int'l. -> 377
+  Creative Commons Attribution 3.0 Unported -> 377
+  Public Domain -> 377
+Character Sheet -> 377
